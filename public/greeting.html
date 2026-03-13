@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hello!</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .container {
+      background: #1e293b;
+      padding: 3rem 2.5rem;
+      border-radius: 12px;
+      text-align: center;
+      max-width: 420px;
+    }
+    h1 {
+      color: #c084fc;
+      font-size: 2.8rem;
+      margin: 0 0 1.5rem 0;
+    }
+    a {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 0.9rem 2.5rem;
+      background: #334155;
+      color: #cbd5e1;
+      text-decoration: none;
+      border-radius: 50px;
+      font-size: 1.1rem;
+    }
+    a:hover {
+      background: #475569;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+    <div class="container">
+        <h1 id="greeting">Hello!</h1>
+        <a href="index.html">Go Back</a>
+    </div>
+     
+
+
+
+  <script>
+
+    const name = sessionStorage.getItem("enteredName");
+
+    if (name && name.trim() !== "") {
+      document.getElementById("greeting").textContent = `Hello, ${name}!`;
+    }
+  
+  </script>
+
+</body>
+</html>
